@@ -1,2 +1,2 @@
 quart>=0.22.0
-hypercorn>=0.16.0
+hypercorn>=0.18.0
